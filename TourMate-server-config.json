@@ -11,5 +11,9 @@
   "ws_path": "/mqtt",
   "auth_required": false,
   "username": null,
-  "password": null
+  "password": null,
+  "minimum_supported_version": "1.0.0",
+  "latest_version": "1.4.0",
+  "force_update": false,
+  "update_url": "https://github.com/MayankmPatel/TourMate/releases/latest"
 }
