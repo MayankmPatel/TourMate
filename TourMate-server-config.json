@@ -1,6 +1,6 @@
 {
   "name": "EMQX Public Sandbox",
-  "host": "broker.emqx.io",
+  "host": "broker.hivemq.com",
   "ports": {
     "tcp": 1883,
     "tls": 8883,
