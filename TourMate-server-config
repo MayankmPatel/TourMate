@@ -1,0 +1,15 @@
+{
+  "name": "EMQX Public Sandbox",
+  "host": "broker.emqx.io",
+  "ports": {
+    "tcp": 1883,
+    "tls": 8883,
+    "ws": 8083,
+    "wss": 8084,
+    "quic": 14567
+  },
+  "ws_path": "/mqtt",
+  "auth_required": false,
+  "username": null,
+  "password": null
+}
