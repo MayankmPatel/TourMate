@@ -2,7 +2,7 @@
 
 Last updated: 30 December 2026
 
-TOURmate lets a group share live locations during a tour. There are no accounts, ads or analytics.
+TOURmate lets a group share live locations during a tour. There are no accounts or ads.
 
 ## What the app uses
 
@@ -25,6 +25,9 @@ These services receive technical data such as your IP address, and:
 - **OpenStreetMap routing (routing.openstreetmap.de)**: your position and your friend's position, sent
   over an encrypted connection only when you ask for a path, and again as you move while it is shown.
 - **GitHub**: a request for the app's settings file.
+- **The message server**: a random ID for your phone, which is not encrypted.
+- **Google ML Kit**, which reads QR codes: phone model and Android version, app version, an ID for this
+  installation, and performance and error data, used by Google for diagnostics and usage analytics.
 
 We do not sell your data.
 
